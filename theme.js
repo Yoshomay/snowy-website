@@ -133,9 +133,10 @@ function themeChange(newTheme) {
 function createBackgroundBy() {
     if (['/css/theme.css', '/css/winter.css'].includes(theme)) {
         let backgroundby = document.createElement('div');
-        backgroundby.classList.add('version');
+        backgroundby.classList.add('madeby');
         backgroundby.id = 'backgroundby';
-        backgroundby.style.bottom = '1%';
+        backgroundby.style.bottom = '75px';
+        backgroundby.style.right = '1%';
 
         if (theme == '/css/theme.css')  backgroundby.innerHTML = `Background by <a href="https://pixabay.com/illustrations/mountains-landscape-night-6243826/" target="_blank">Mehdibahrami</a>`
         if (theme == '/css/winter.css') backgroundby.innerHTML = `Background by <a href="https://unsplash.com/photos/a-snowy-landscape-with-trees-in-the-foreground-AKhkPXnobXw" target="_blank">Oleg Demakov</a>`
